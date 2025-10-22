@@ -1261,7 +1261,7 @@ class AndroidDriver(
 
         private const val SERVER_LAUNCH_TIMEOUT_MS = 15000L
         private const val MAESTRO_DRIVER_STARTUP_TIMEOUT = "MAESTRO_DRIVER_STARTUP_TIMEOUT"
-        private const val WINDOW_UPDATE_TIMEOUT_MS = 750
+        private const val WINDOW_UPDATE_TIMEOUT_MS = 2000
 
         private val REGEX_OPTIONS = setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL, RegexOption.MULTILINE)
 

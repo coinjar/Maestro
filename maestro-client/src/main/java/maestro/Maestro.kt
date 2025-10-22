@@ -300,6 +300,10 @@ class Maestro(
 
         val retries = getNumberOfRetries(retryIfNoChange)
         repeat(retries) {
+            // Wait for screen to be static immediately before tapping to avoid tapping during transitions
+            LOGGER.info("Waiting for screen to be static before tapping")
+            driver.waitUntilScreenIsStatic(2000)
+
             if (longPress) {
                 driver.longPress(Point(x, y))
             } else if (tapRepeat != null) {
@@ -337,6 +341,10 @@ class Maestro(
 
         val retries = getNumberOfRetries(retryIfNoChange)
         repeat(retries) {
+            // Wait for screen to be static immediately before tapping to avoid tapping during transitions
+            LOGGER.info("Waiting for screen to be static before tapping")
+            driver.waitUntilScreenIsStatic(2000)
+
             if (longPress) {
                 driver.longPress(Point(x, y))
             } else if (tapRepeat != null) {
